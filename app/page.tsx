@@ -24,6 +24,10 @@ export default function CRMEnrichment() {
     setLoading(false);
   };
 
+  const placeholder = `Name: John Smith | Email: john@acme.com | Company: ACME Inc
+Name: Jon Smith | Email: jsmith@acme.com | Company:
+Name: Johnny Smith | Email: johnsmith@gmail.com | Company: ACME Inc`;
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-950 to-gray-900 text-white font-sans">
       <header className="border-b border-white/10">
@@ -44,7 +48,7 @@ export default function CRMEnrichment() {
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Name: John Smith | Email: john@acme.com | Company: ACME Inc&#10;Name: Jon Smith | Email: jsmith@acme.com | Company: &#10;Name: Johnny Smith | Email: johnsmith@gmail.com | Company: ACME Inc..."
+            placeholder={placeholder}
             className="w-full h-52 bg-white/5 border border-white/10 rounded-xl p-4 text-sm text-white placeholder-gray-500 resize-none focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500"
           />
           <div className="flex items-center justify-between">
